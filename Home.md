@@ -10,7 +10,7 @@ Better name ideas?
 
     1. Have user specify lat, long, and attribute columns in the data file, and home point row
 
-    2. IF the home point has a 0 or NA value, 
+    2. IF the home point has a 0 or NA value, don't include it in the isolines, but overlay it as a box at the end
 
 4. Zeroth cut: 
 
