@@ -66,9 +66,7 @@ Better name ideas?
 
     * *** HOME
 
-        * Does this have to be dynamic?
-
-            * Functionality for v2
+        * Does this have to be dynamic? (Functionality for v2)
 
     * Lat/Long?
 
@@ -104,10 +102,7 @@ Better name ideas?
 
     * Iterate-able?
 
-    * How to set cutoff for inclusion at all? Important for larger datasets where you only care about "significant" relationships
-
-        * YES
-
+    * How to set cutoff for inclusion at all? Important for larger datasets where you only care about "significant" relationships (YES)
     * Pre-baked options for equal interval, quantile, ‘pretty breaks’ etc?
 
 Outputs:
