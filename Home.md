@@ -140,8 +140,6 @@ Code Components (D3 as base)
 
     * [http://geoexamples.com/d3-raster-tools-docs/plot/isolines.html](http://geoexamples.com/d3-raster-tools-docs/plot/isolines.html) 
 
-        * s
-
 * Orientation
 
 * Distance
